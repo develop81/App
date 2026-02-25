@@ -1,0 +1,98 @@
+.lmj-plant-item-cover {
+  height: 250px;
+  width: 250px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.lmj-plant-item {
+  margin: 10px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  text-transform: capitalize;
+  position: relative;
+  /* background-color: #574f4f; */
+  border-radius: 20px;
+  /* align-items: center; */
+  margin: 10px;
+}
+
+.lmj-plant-item-price {
+  position: absolute;
+  border-radius: 20px 20px 20px 0;
+  background-color: #31b472;
+  color: white;
+  padding: 15px;
+  right: 0;
+  top: 0;
+  font-weight: 500;
+}
+
+button,
+select {
+  border: 2px solid #31b572;
+  border-radius: 8px;
+  cursor: pointer;
+  height: 40px;
+  outline: 0;
+}
+
+.lmj-plant-item-bestSales {
+  color: red;
+  background: green;
+  position: absolute;
+  left: 40px;
+  top: 80px;
+  font-weight: 500;
+}
+.lmj-plant-item-sales {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  font-weight: 500;
+  color: white;
+  padding: 5px 10px;
+  background-color: #31b572;
+}
+.lmj-plant-item-sold {
+  color: blue;
+  background: yellow;
+  position: absolute;
+  left: 30px;
+  top: 10px;
+  font-weight: 500;
+  padding: 5px 10px;
+  /* background-color: #31b572; */
+}
+.lmj-plant-item-specialOffert {
+  position: absolute;
+  left: 10px;
+  top: 50px;
+  font-weight: 500;
+  /* font-size: 30px; */
+  color: rgb(194, 29, 29);
+  padding: 5px 10px;
+  background-color: #31b572;
+}
+.lmj-plant-item-best-sales {
+  position: absolute;
+  left: 10px;
+  top: 200px;
+  font-weight: 500;
+  /* font-size: 30px; */
+  color: rgb(194, 29, 29);
+  padding: 5px 10px;
+  background-color: #b5318d;
+}
+
+.lmj-plant-item-available {
+  position: absolute;
+  left: 10px;
+  top: 150px;
+  font-weight: 500;
+  color: rgb(215, 3, 3);
+  padding: 5px 10px;
+  background-color: #54b531;
+}
